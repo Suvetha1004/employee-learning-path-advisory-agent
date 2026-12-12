@@ -1,0 +1,16 @@
+﻿# SYNTHETIC DEMONSTRATION DATA — NOT REAL
+employee_id,skill,proficiency
+E2001,Python,2
+E2001,SQL,1
+E2002,SQL,1
+E2002,Excel,1
+E2003,SQL,2
+E2003,Excel,2
+E2003,Communication,1
+E2004,Excel,1
+E2005,Python,1
+E2005,SQL,1
+E2006,Excel,3
+E2006,SQL,2
+E2006,Requirements Gathering,2
+E2006,Communication,2

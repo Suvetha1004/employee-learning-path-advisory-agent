@@ -1,0 +1,19 @@
+﻿# SYNTHETIC DEMONSTRATION DATA — NOT REAL
+course_id,title,skill,level,hours,cost,prerequisite_id
+C101,Python Basics,Python,1,12,0,
+C102,Intermediate Python,Python,2,18,100,C101
+C103,Advanced Python,Python,3,24,200,C102
+C201,SQL Basics,SQL,1,10,0,
+C205,Data Analysis with SQL,SQL,2,16,150,C101
+C206,Advanced SQL,SQL,3,20,180,C205
+C301,Excel Essentials,Excel,1,8,0,
+C302,Excel for Analysis,Excel,2,12,80,C301
+C303,Advanced Excel Modelling,Excel,3,16,120,C302
+C401,Data Visualisation Basics,Data Visualisation,1,8,0,C301
+C402,Dashboard Design,Data Visualisation,2,14,130,C401
+C501,Statistics Foundations,Statistics,1,12,0,
+C502,Applied Statistics,Statistics,2,18,160,C501
+C601,Requirements Gathering Basics,Requirements Gathering,1,6,0,
+C602,Requirements Workshops,Requirements Gathering,2,10,90,C601
+C701,Workplace Communication,Communication,1,6,0,
+C702,Presenting to Stakeholders,Communication,2,8,70,C701

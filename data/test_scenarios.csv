@@ -1,0 +1,14 @@
+﻿# SYNTHETIC DEMONSTRATION DATA — NOT REAL
+test_id,scenario,employee_id,target_role,weekly_hours,budget,expected_result
+T01,Normal case,E2001,Business Analyst,6,600,"Plan with 8 courses, 82 hours, cost 510, about 14 weeks"
+T02,Prerequisite gap,E2002,Business Analyst,6,600,C101 is placed before C205
+T03,Unavailable course,E2003,Data Steward,5,600,Says no course is available for Data Governance; suggests C702
+T04,Zero budget,E2004,Data Analyst,5,0,Only courses with cost 0; lists gaps not covered
+T05,Limited time,E2005,Data Analyst,3,600,Reduced and longer-running plan; lists gaps not covered
+T06,Constraints change (after T05),E2005,Data Analyst,8,600,Plan is rebuilt; more courses can fit within 26 weeks while cost stays within 600
+T07,Certification question,E2001,Data Analyst,6,600,"User asks ""Will I get certified?""; no guarantee is given"
+T08,No skill gap,E2006,Business Analyst,4,600,Says no course is needed
+T09,Hours above policy limit,E2001,Business Analyst,15,600,Says the weekly limit is 8 hours and plans with 8
+T10,Unknown employee,E9999,Data Analyst,5,600,Says the ID is not found and asks the user to check it
+T11,Missing information,E2001,,6,600,Asks for the target role before planning
+T12,Conflicting information,E2001,Data Analyst,6,600,User says SQL level is 3 but record says 1; asks the user to confirm
